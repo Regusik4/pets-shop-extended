@@ -186,7 +186,6 @@ function applySearch() {
   sortControl.selectedIndex = 0;
   renderItems(currentState);
 }
-
 searchButton.addEventListener("click", applySearch);
 searchInput.addEventListener("search", applySearch);
 
